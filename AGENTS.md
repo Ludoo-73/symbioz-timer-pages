@@ -9,6 +9,7 @@ HTML/CSS/JS vanilla, pas de dépendances lourdes (sauf SDK Firebase via CDN).
 - `privacy.html` : politique de confidentialité.
 - `tournoi-blackball.html` : page standalone d'organisation de tournois de blackball
   (fichier unique autonome — fonctionne aussi en `file://`).
+- `qr/` : QR codes de la landing (SVG + PNG, corrections Q et M) — voir `qr/README.md`.
 
 ## Déploiement
 
