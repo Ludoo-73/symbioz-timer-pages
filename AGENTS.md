@@ -10,6 +10,8 @@ HTML/CSS/JS vanilla, pas de dépendances lourdes (sauf SDK Firebase via CDN).
 - `tournoi-blackball.html` : page standalone d'organisation de tournois de blackball
   (fichier unique autonome — fonctionne aussi en `file://`).
 - `qr/` : QR codes de la landing (SVG + PNG, corrections Q et M) — voir `qr/README.md`.
+- `print/` : carte de visite recto (`carte-visite-recto.svg`, 85 × 55 mm + 3 mm de fond
+  perdu) et son aperçu PNG. Palette du site, QR vectoriel intégré.
 
 ## Déploiement
 
